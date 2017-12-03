@@ -6,7 +6,7 @@ JAX-WS specification is already included in the JDK package.You don't need to ad
 
 **JAX-RS**
 
-JAX-RS is a Java API developed by Oracle. There are multiple reference implementations of this API including Jersey, Apache CXF, RESTeasy, etc…
+JAX-RS is a Java API developed by Oracle. There are multiple reference implementations of this API including Jersey, Apache CXF, RESTeasy,RESTlet etc…
 
 When you use CXF or Jersey, you dont need to include a dependency explicitly for javax.ws.rs, as it's already included as a transitive dependency for those, meaning that it will be downloaded automatically.
 
