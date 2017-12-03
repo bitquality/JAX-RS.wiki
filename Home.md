@@ -2,4 +2,16 @@ Welcome to the JAX-RS wiki!
 
 javax.ws.rs is the package that contains the JAX-RS API Specification.
 
-JAX-WS specification is already included in the package.
+JAX-WS specification is already included in the JDK package.You don't need to add any package.
+
+**JAX-RS**
+
+JAX-RS is a Java API developed by Oracle. There are multiple reference implementations of this API including Jersey, Apache CXF, RESTeasy, etc…
+
+When you use CXF or Jersey, you dont need to include a dependency explicitly for javax.ws.rs, as it's already included as a transitive dependency for those, meaning that it will be downloaded automatically.
+
+**Jersey**
+Jersey is a reference implementation of the JAX-RS 2.0 API. Jersey is extensible and provides additional functionality to the API.
+
+**Apache Tomcat**
+Apache Tomcat is a popular, open source implementation of the Java Servlet API. A servlet is “a Java class used to extend the capabilities of servers.”
