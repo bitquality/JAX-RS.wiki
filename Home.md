@@ -11,10 +11,22 @@ JAX-RS is a Java API developed by Oracle. There are multiple reference implement
 When you use CXF or Jersey, you dont need to include a dependency explicitly for javax.ws.rs, as it's already included as a transitive dependency for those, meaning that it will be downloaded automatically.
 
 **Jersey**
+
 Jersey is a reference implementation of the JAX-RS 2.0 API. Jersey is extensible and provides additional functionality to the API.
 
 **Apache Tomcat**
+
 Apache Tomcat is a popular, open source implementation of the Java Servlet API. A servlet is “a Java class used to extend the capabilities of servers.”
 
 **JavaEE IDE**
-Tools to support enterprise frameworks, like JavaEE or Grails, are only available in paid version. If need a free JavaEE IDE, then use Netbeans,which is similar to IntelliJ but free, or Eclipse, which is also great, but more different
+
+Tools to support enterprise frameworks, like JavaEE or Grails, are only available in paid version. If need a free JavaEE IDE, then use Netbeans,which is similar to IntelliJ but free, or Eclipse, which is also great, but more different.
+
+**Adding Jersey with Maven**
+
+
+<dependency>
+    <groupId>com.sun.jersey</groupId>
+    <artifactId>jersey-bundle</artifactId>
+    <version>1.18.3</version>
+</dependency>
