@@ -35,10 +35,14 @@ Tools to support enterprise frameworks, like JavaEE or Grails, are only availabl
 
 `</dependency>`
 
+
 JPA Packages
 
 javax.persistence             - Core API
+
 javax.persistence.criteria    - Criteria API
+
 javax.persistence.metamodel   - Metamodel API
+
 javax.persistence.spi         - SPI for JPA providers
 
