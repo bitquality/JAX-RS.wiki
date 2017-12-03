@@ -16,4 +16,5 @@ Jersey is a reference implementation of the JAX-RS 2.0 API. Jersey is extensible
 **Apache Tomcat**
 Apache Tomcat is a popular, open source implementation of the Java Servlet API. A servlet is “a Java class used to extend the capabilities of servers.”
 
+**JavaEE IDE**
 Tools to support enterprise frameworks, like JavaEE or Grails, are only available in paid version. If need a free JavaEE IDE, then use Netbeans,which is similar to IntelliJ but free, or Eclipse, which is also great, but more different
