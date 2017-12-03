@@ -25,8 +25,8 @@ Tools to support enterprise frameworks, like JavaEE or Grails, are only availabl
 **Adding Jersey with Maven**
 
 
-<dependency>
-    <groupId>com.sun.jersey</groupId>
-    <artifactId>jersey-bundle</artifactId>
-    <version>1.18.3</version>
-</dependency>
+`<dependency>`
+    `<groupId>com.sun.jersey</groupId>`
+    `<artifactId>jersey-bundle</artifactId>`
+    `<version>1.18.3</version>`
+`</dependency>`
