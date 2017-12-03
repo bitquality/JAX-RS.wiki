@@ -36,7 +36,17 @@ Tools to support enterprise frameworks, like JavaEE or Grails, are only availabl
 `</dependency>`
 
 
-JPA Packages
+**JPA Packages**
+
+The Java Persistence API provides Java developers with an object/relational mapping facility for managing relational data in Java applications. Java Persistence consists of four areas:
+
+1. The Java Persistence API
+
+2. The query language
+
+3. The Java Persistence Criteria API
+
+4. Object/relational mapping metadata
 
 javax.persistence             - Core API
 
